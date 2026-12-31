@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://codewithfuzail.github.io/chakrir-khobor/sitemap.xml
